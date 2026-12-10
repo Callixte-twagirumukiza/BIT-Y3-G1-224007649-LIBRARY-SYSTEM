@@ -80,3 +80,8 @@ See [tests/test_plan.md](tests/test_plan.md) for expected behavior and the lates
 ## Apache DocumentRoot note
 
 For local development, the project can remain at `C:\xampp\htdocs\library-system` and run from `public/`. For deployment, configure Apache's `DocumentRoot` to the project's `public` directory and keep application code, configuration, SQL files, documentation and tests outside the web root. Use HTTPS and deployment-specific database credentials.
+## Demonstration Video
+
+Watch the project demonstration:
+
+[▶ Watch Library System Demonstration](demonstration/library-system-demo.mp4)
