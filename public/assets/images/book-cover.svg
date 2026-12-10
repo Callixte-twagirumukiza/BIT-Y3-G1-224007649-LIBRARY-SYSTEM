@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" role="img" aria-labelledby="title">
+  <title id="title">Academic book cover</title>
+  <rect width="180" height="240" rx="8" fill="#102a43"/>
+  <rect x="12" y="12" width="156" height="216" rx="4" fill="#163b63" stroke="#dec27f" stroke-width="3"/>
+  <path d="M90 50c-20-12-44-10-62-4v128c20-6 43-5 62 8V50zm0 0c20-12 44-10 62-4v128c-20-6-43-5-62 8V50z" fill="#fbfaf7" opacity=".96"/>
+  <path d="M90 50v132" stroke="#c69c4a" stroke-width="3"/>
+  <path d="M54 92h22M104 92h22M54 116h22M104 116h22" stroke="#102a43" stroke-width="5" stroke-linecap="round"/>
+  <rect x="72" y="198" width="36" height="5" rx="2" fill="#c69c4a"/>
+</svg>

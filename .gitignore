@@ -1,0 +1,26 @@
+# Environment and local configuration
+.env
+
+# PHP
+/vendor/
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# XAMPP uploads and temporary files
+/public/uploads/
+/tmp/
+
+# Local database exports and credentials
+*.sqlite
+*.sql.bak
+/config/*.local.php
+
+# Test and temporary artifacts
+/tests/*.actual
+/tests/*.log
+*.tmp
